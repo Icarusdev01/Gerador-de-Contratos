@@ -1,0 +1,21 @@
+/* Paleta: grafite / verde-oliva */
+:root{
+  --grafite: #2b2b2b;
+  --grafite-2: #4b4b4b;
+  --olive: #556B2F;
+  --olive-2: #8DA16F;
+  --bg: #F5F6F7;
+}
+
+/* Tipografia monospace para contratos */
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", monospace; }
+
+/* Pequenos ajustes visuais */
+.sidebar-btn { display: inline-block; width: 100%; }
+#preview { font-family: 'Times New Roman', Times, serif; line-height: 1.5; white-space: pre-wrap; }
+
+/* Responsividade */
+@media (max-width: 900px){
+  aside { display: none; }
+  #contentArea { grid-template-columns: 1fr !important; }
+}
